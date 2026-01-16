@@ -1,6 +1,17 @@
 package h1;
 
 public class Node {
-	Node next;
 	
+	private Node next;
+	
+	public Node(Node n) {
+		next = n;
+	}
+	
+	public Node getNext() {
+		return next;
+	}
+	public void setNest(Node n) {
+		next = n;
+	}
 }
